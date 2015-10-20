@@ -1,0 +1,3 @@
+- staticatr
+- Octopress 
+- Jekyll 
