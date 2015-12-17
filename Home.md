@@ -11,3 +11,6 @@
 - [CodeMirror](https://github.com/codemirror/CodeMirror) (In-browser code editor)
 - [staticatr](https://github.com/krampstudio/staticatr) (Generates a static and internationalized blog from Markdown pages)
 
+## Useful
+- [Getting Started with JGit](http://www.javacodegeeks.com/2015/12/getting-started-jgit.html)
+
