@@ -15,6 +15,7 @@
 - [Creating a Blog Engine in 15 minutes in Java](https://www.youtube.com/watch?v=zCmYM6FgxF4)
 - [Create a Blog in 15 minutes with Portofino 4](https://dzone.com/articles/create-blog-15-minutes)
 - [A Java Blog Application](http://www.cs.trincoll.edu/hfoss/wiki/Tutorial:_A_Java_Blog_Application)
+- [Building a Blog system with the Spark Web Application Framework, Freemarker and MongoDB](https://university.mongodb.com/courses/10gen/M101J/2015_May/courseware/Week_1_Introduction/)
 
 ## Useful
 - [Getting Started with JGit](http://www.javacodegeeks.com/2015/12/getting-started-jgit.html)
