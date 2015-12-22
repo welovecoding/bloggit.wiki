@@ -11,6 +11,11 @@
 - [CodeMirror](https://github.com/codemirror/CodeMirror) (In-browser code editor)
 - [staticatr](https://github.com/krampstudio/staticatr) (Generates a static and internationalized blog from Markdown pages)
 
+## Blog Tutorials
+- [Creating a Blog Engine in 15 minutes in Java](https://www.youtube.com/watch?v=zCmYM6FgxF4)
+- [Create a Blog in 15 minutes with Portofino 4](https://dzone.com/articles/create-blog-15-minutes)
+- [A Java Blog Application](http://www.cs.trincoll.edu/hfoss/wiki/Tutorial:_A_Java_Blog_Application)
+
 ## Useful
 - [Getting Started with JGit](http://www.javacodegeeks.com/2015/12/getting-started-jgit.html)
 
