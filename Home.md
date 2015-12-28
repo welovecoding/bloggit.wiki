@@ -7,6 +7,9 @@
 - [Octopress](http://octopress.org/) (Provides extra functionality for Jekyll)
 - [Pelican](http://blog.getpelican.com/) (Static Site Generator powered by Python)
 
+## Reviews
+- [What static website generator to choose: Jekyll, Middleman, Roots, Hugo reviewed](http://www.smashingmagazine.com/2015/11/static-website-generators-jekyll-middleman-roots-hugo-review/)
+
 ## Under Development
 - [CodeMirror](https://github.com/codemirror/CodeMirror) (In-browser code editor)
 - [staticatr](https://github.com/krampstudio/staticatr) (Generates a static and internationalized blog from Markdown pages)
